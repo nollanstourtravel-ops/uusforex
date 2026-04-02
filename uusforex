@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mulai Trading Sekarang</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white">
+
+  <!-- HERO -->
+  <section class="text-center py-16 px-6">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">
+      Mulai Trading XAUUSD Hari Ini 🚀
+    </h1>
+    <p class="text-lg text-gray-300 mb-6">
+      Gabung sekarang & pelajari strategi trading yang simpel + berpotensi profit
+    </p>
+    <a href="#register" class="bg-yellow-500 text-black px-6 py-3 rounded-2xl font-semibold hover:bg-yellow-400 transition">
+      Daftar Sekarang
+    </a>
+  </section>
+
+  <!-- BENEFIT -->
+  <section class="py-12 px-6 bg-gray-900">
+    <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-6 text-center">
+      <div class="p-4 rounded-2xl bg-black shadow">
+        <h3 class="text-xl font-bold mb-2">📊 Analisa Harian</h3>
+        <p class="text-gray-400">Dapatkan update market XAUUSD setiap hari</p>
+      </div>
+      <div class="p-4 rounded-2xl bg-black shadow">
+        <h3 class="text-xl font-bold mb-2">🎯 Entry Jelas</h3>
+        <p class="text-gray-400">Signal trading dengan risk management</p>
+      </div>
+      <div class="p-4 rounded-2xl bg-black shadow">
+        <h3 class="text-xl font-bold mb-2">🔥 Komunitas</h3>
+        <p class="text-gray-400">Belajar bareng trader lain biar cepat berkembang</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="py-12 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-8">Apa Kata Mereka?</h2>
+    <div class="max-w-3xl mx-auto space-y-4">
+      <div class="bg-gray-900 p-4 rounded-xl">
+        "Baru 2 minggu belajar, udah ngerti cara entry yang benar!"
+      </div>
+      <div class="bg-gray-900 p-4 rounded-xl">
+        "Signalnya jelas & gampang diikutin, cocok buat pemula"
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section id="register" class="py-12 px-6 bg-gray-900">
+    <h2 class="text-3xl font-bold text-center mb-6">Daftar Sekarang</h2>
+    <div class="max-w-3xl mx-auto">
+      <iframe src="https://ma.valetax-indonesia.com/embed/register/block/e3n2surdVO%2FM1CPoOd4MyxtNO%2BEwhVIofEUp3ZEjCKgY7h11nThRDHZn3He6FEDGT5rDBDHWnZqxnxGEfwXM7HsGArj1wJAjsjaH76NiX7ba4CmqCAsJZ%2BCmrEVnz41r?lang=en&background=default" 
+        width="100%" height="500px" class="rounded-xl"></iframe>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="text-center py-12 px-6">
+    <h2 class="text-2xl font-bold mb-4">Jangan Ketinggalan Opportunity 🚀</h2>
+    <a href="#register" class="bg-yellow-500 text-black px-6 py-3 rounded-2xl font-semibold hover:bg-yellow-400 transition">
+      Mulai Sekarang
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-6 text-gray-500">
+    © 2026 Trading Academy | All Rights Reserved
+  </footer>
+
+</body>
+</html>
